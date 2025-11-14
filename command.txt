@@ -1,0 +1,7 @@
+=> For the crete view
+php artisan make:view contactus
+
+==> For the Run laravel project
+php artisan serve
+
+
